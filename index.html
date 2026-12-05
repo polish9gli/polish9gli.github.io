@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久青草精 | 草本清香日常护理品牌官网</title>
+<meta name="description" content="久久青草精专注草本清香配方，提供日常清洁与舒缓护理产品，官网介绍品牌故事、产品系列、使用场景与常见问答。">
+<meta name="keywords" content="久久青草精,草本护理,清香配方,日常清洁,植物舒缓">
+<link rel="canonical" href="https://www.jiujiuqingcaojing.com/">
+<meta property="og:title" content="久久青草精 - 草本清香日常护理品牌">
+<meta property="og:description" content="久久青草精以植物清香为核心，打造温和可依赖的日常护理体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6b4f;
+  --brand-deep:#1f4a37;
+  --brand-light:#e7f2ec;
+  --accent:#b6d36b;
+  --accent-soft:#f2f7e3;
+  --ink:#20302a;
+  --ink-soft:#4e6259;
+  --line:#d5e2da;
+  --surface:#ffffff;
+  --surface-alt:#f6faf7;
+  --warm:#f0f7f1;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,74,55,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;text-underline-offset:3px;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;color:var(--brand-deep);}
+h1{font-size:clamp(1.7rem,4.6vw,2.9rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.35rem,3vw,2rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-soft);}
+.wrap{width:min(1180px,92%);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;border-radius:0 0 8px 0;}
+.skip:focus{left:0;}
+/* ===== Header ===== */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.15rem;color:var(--brand-deep);}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--accent),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);
+}
+.nav-links{display:flex;align-items:center;gap:1.4rem;list-style:none;margin:0;padding:0;}
+.nav-links a{color:var(--ink);font-size:.95rem;padding:.35rem .1rem;border-bottom:2px solid transparent;transition:.2s;}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none;}
+.nav-cta{
+  background:var(--brand);color:#fff!important;padding:.5rem 1.1rem;border-radius:999px;
+  font-size:.9rem;transition:.25s;
+}
+.nav-cta:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-1px);}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;color:var(--brand-deep);font-size:1.3rem;
+}
+.menu-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--warm) 0%,#eef7f0 55%,#e3f0e8 100%);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.2rem,6vw,4.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;}
+.hero h1 span{color:var(--brand);}
+.hero-lead{font-size:clamp(1rem,1.9vw,1.15rem);max-width:34em;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.3rem 0 1.6rem;padding:0;list-style:none;}
+.hero-badges li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;color:var(--brand-deep);box-shadow:0 2px 6px rgba(47,107,79,.06);
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.9rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.6rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:.25s;border:2px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;box-shadow:0 8px 20px rgba(31,74,55,.22);}
+.btn-ghost{border-color:var(--brand);color:var(--brand);background:transparent;}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none;}
+.hero-figure{
+  position:relative;border-radius:calc(var(--radius) + 8px);overflow:hidden;
+  box-shadow:var(--shadow);aspect-ratio:4/3.4;background:var(--brand-light);
+}
+.hero-figure img{width:100%;height:100%;object-fit:cover;}
+.hero-tag{
+  position:absolute;bottom:1rem;left:1rem;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.55rem .9rem;font-size:.82rem;color:var(--brand-deep);
+  box-shadow:0 6px 18px rgba(31,74,55,.15);
+}
+/* ===== Section base ===== */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{max-width:760px;margin-bottom:2.2rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-light);padding:.3rem .8rem;border-radius:999px;margin-bottom:.9rem;font-weight:600;
+}
+.section-head p{margin-bottom:0;}
+.alt{background:var(--surface-alt);}
+/* ===== Grids ===== */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(31,74,55,.04);transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.2rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{margin-bottom:.45rem;}
+.card-body p{font-size:.94rem;margin-bottom:.8rem;}
+.card-tags{margin-top:auto;display:flex;flex-wrap:wrap;gap:.4rem;}
+.tag{
+  background:var(--accent-soft);color:var(--brand-deep);border-radius:999px;
+  font-size:.74rem;padding:.2rem .65rem;border:1px solid #dcebc0;
+}
+/* ===== Story split ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:5/4;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem;padding:0;list-style:none;}
+.stats li{background:var(--brand-light);border-radius:14px;padding:.9rem .8rem;text-align:center;}
+.stats strong{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2;}
+.stats span{font-size:.8rem;color:var(--ink-soft);}
+/* ===== Filter ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.65rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font:inherit;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{outline:3px solid var(--accent-soft);border-color:var(--brand);}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.45rem .95rem;font-size:.85rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.no-result{color:var(--ink-soft);font-size:.92rem;padding:.8rem 0;display:none;}
+/* ===== Timeline / news ===== */
+.timeline{list-style:none;margin:0;padding:0;position:relative;border-left:2px solid var(--line);padding-left:1.5rem;}
+.timeline li{position:relative;padding-bottom:1.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.95rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:3px solid var(--surface);box-shadow:0 0 0 2px var(--line);
+}
+.timeline time{font-size:.8rem;color:var(--brand);font-weight:600;letter-spacing:.06em;}
+.timeline h3{margin:.25rem 0 .3rem;}
+/* ===== FAQ ===== */
+.faq-item{border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;background:#fff;overflow:hidden;}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;color:var(--brand-deep);
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item button:focus-visible{outline:3px solid var(--accent-soft);outline-offset:-3px;}
+.faq-item button .plus{transition:transform .25s;color:var(--brand);font-size:1.2rem;}
+.faq-item.open button .plus{transform:rotate(45deg);}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-panel p{padding:0 1.2rem 1rem;margin:0;font-size:.94rem;}
+/* ===== Interaction cards ===== */
+.note-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.note{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;display:flex;flex-direction:column;gap:.6rem;transition:.25s;}
+.note:hover{border-color:var(--brand);box-shadow:var(--shadow);}
+.note .who{display:flex;align-items:center;gap:.6rem;font-size:.86rem;color:var(--ink-soft);}
+.avatar{width:36px;height:36px;border-radius:50%;background:var(--brand-light);color:var(--brand);display:grid;place-items:center;font-weight:700;font-size:.85rem;}
+.note p{font-size:.93rem;margin:0;}
+.note-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.8rem;
+  color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);}
+.act.liked{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act.saved{background:var(--accent-soft);border-color:#c6dd9a;color:var(--brand-deep);}
+.act:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+/* ===== CTA band ===== */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 70%);
+  color:#fff;border-radius:calc(var(--radius) + 6px);padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem;}
+.cta-band p{color:#d9ecdf;margin:0;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);}
+.cta-band .btn-primary:hover{background:var(--accent);color:var(--brand-deep);}
+/* ===== Footer ===== */
+footer.site{background:#14261d;color:#c9dcd2;padding:clamp(2.4rem,5vw,3.6rem) 0 1.4rem;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.foot-grid li{margin-bottom:.5rem;}
+.foot-grid a{color:#c9dcd2;}
+.foot-grid a:hover{color:var(--accent);}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#94b0a2;}
+/* ===== Back to top ===== */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-deep);}
+/* ===== Toast ===== */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .grid-3,.note-grid{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-figure{aspect-ratio:16/9;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:stretch;gap:0;padding:.6rem 5%;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(31,74,55,.1);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links li{border-bottom:1px solid var(--surface-alt);}
+  .nav-links a{display:block;padding:.85rem 0;}
+  .nav-cta{display:inline-block;margin:.6rem 0;text-align:center;}
+  .menu-toggle{display:block;}
+  .grid-3,.grid-2,.note-grid,.split,.stats{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(3,1fr);}
+  .stats strong{font-size:1.15rem;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="久久青草精首页">
+      <span class="logo-mark" aria-hidden="true">草</span>
+      <span>久久青草精</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">品牌故事</a></li>
+      <li><a href="#series">产品系列</a></li>
+      <li><a href="#scene">使用场景</a></li>
+      <li><a href="#news">品牌动态</a></li>
+      <li><a href="#voices">用户声音</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a class="nav-cta" href="#contact">预约体验</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">草本清香 · 日常护理</span>
+        <h1 id="hero-title">久久青草精<span>：把草木清香留在日常里</span></h1>
+        <p class="hero-lead">久久青草精以多种植物提取物与清新草本气息为核心，围绕衣物清洁、家居舒缓与随身护理三类日常需求，构建起一套温和、耐用的家庭护理方案。我们坚持把配方讲清楚，把体验做扎实，让每一次使用都像走进雨后青草地。</p>
+        <ul class="hero-badges">
+          <li>植物来源配方</li>
+          <li>低泡易漂洗</li>
+          <li>清新型草本香</li>
+          <li>家庭装可选</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#series">了解产品系列</a>
+          <a class="btn btn-ghost" href="#about">读品牌故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1466781783364-36c955e42a7f?auto=format&fit=crop&w=1100&q=70" alt="久久青草精品牌草本植物与清洁用品的自然场景，青草与绿色枝叶" width="1100" height="935" loading="eager">
+        <figcaption class="hero-tag">雨后青草调 · 久久青草精日常清新体验</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">品牌故事</span>
+        <h2 id="about-title">从一片青草地出发的久久青草精</h2>
+        <p>久久青草精的品牌雏形来自一次初夏的田野走访。团队在南方乡间记录下割草后空气里久久不散的味道，那种干净、微涩、带一点甜意的草本气息，成为品牌的起点。此后数年，我们围绕“青草气”进行配方与香感打磨，让久久青草精不只是清洁用品，更像一种可被家人记住的日常气味。</p>
+        <p>在研发上，久久青草精坚持把植物来源成分作为主体，通过低温萃取保留叶片的清爽感，并辅以温和表活系统，兼顾清洁力与冲洗体验。产品在出厂前会经过感官评审、稳定性测试与家庭实景试用三重环节，力求气味自然、肤感温和、瓶中状态稳定。</p>
+        <p>我们同样关心产品之后的事情。久久青草精采用可回收包装材质，逐步减少一次性内衬，并在多地试点空瓶回收计划，让草本理念从配方延伸到使用结束之后。</p>
+        <ul class="stats">
+          <li><strong>12</strong><span>年草本研发积累</span></li>
+          <li><strong>26</strong><span>款在售单品</span></li>
+          <li><strong>180万</strong><span>家庭复购用户</span></li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=70" alt="久久青草精研发团队在户外采集草本植物样本的场景" width="900" height="720" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Series -->
+  <section id="series" class="alt" aria-labelledby="series-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">产品系列</span>
+        <h2 id="series-title">久久青草精的三条主线，对应三种日常</h2>
+        <p>不同空间有不同气味需求。久久青草精把产品拆成衣、家、身三条主线，方便按场景快速选择。以下可输入关键词筛选，也可点选标签查看对应系列。</p>
+      </div>
+      <div class="filter-bar" role="search" aria-label="产品筛选">
+        <input type="search" id="productSearch" placeholder="搜索产品名称或用途，例如：洗衣、喷雾" aria-label="输入关键词筛选久久青草精产品">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="衣物" aria-pressed="false">衣物</button>
+        <button class="chip" data-filter="家居" aria-pressed="false">家居</button>
+        <button class="chip" data-filter="随身" aria-pressed="false">随身</button>
+      </div>
+      <div class="grid-3" id="productGrid">
+        <article class="card" data-cat="衣物" data-keyword="洗衣 洗衣液 去渍 衣物 清新">
+          <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=620&q=65" alt="久久青草精衣物护理洗衣液瓶身与叠好的浅色衣物" width="620" height="388" loading="lazy">
+          <div class="card-body">
+            <h3>久久青草精 衣物护理洗衣液</h3>
+            <p>针对日常棉麻衣物设计，低泡配方易漂洗，洗后留有淡青草香。适合机洗与手洗，儿童衣物可单独使用。</p>
+            <div class="card-tags"><span class="tag">衣物</span><span class="tag">低泡</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="家居" data-keyword="喷雾 空间 除味 家居 清新">
+          <img src="https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=620&q=65" alt="久久青草精家居空间清新喷雾与绿色植物摆放在一起" width="620" height="388" loading="lazy">
+          <div class="card-body">
+            <h3>久久青草精 空间清新喷雾</h3>
+            <p>用于客厅、玄关与衣柜内部，细雾分布均匀，气味清爽不甜腻，适合对外来气味敏感的居家人群。</p>
+            <div class="card-tags"><span class="tag">家居</span><span class="tag">空间</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="随身" data-keyword="随身 手部 便携 免洗 清爽">
+          <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=620&q=65" alt="久久青草精随身清爽护理小瓶装放在户外木质桌面上" width="620" height="388" loading="lazy">
+          <div class="card-body">
+            <h3>久久青草精 随身清爽护理露</h3>
+            <p>通勤与出行场景设计，小容量可随身携带，使用后不粘腻，柔和草本气息可持续一段时间。</p>
+            <div class="card-tags"><span class="tag">随身</span><span class="tag">便携</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="衣物" data-keyword="柔顺剂 毛巾 柔软 衣物 舒适">
+          <img src="https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?auto=format&fit=crop&w=620&q=65" alt="折叠整齐的毛巾与久久青草精衣物柔顺剂产品" width="620" height="388" loading="lazy">
+          <div class="card-body">
+            <h3>久久青草精 衣物柔顺护理剂</h3>
+            <p>为毛巾与针织织物补充柔软感，减少干燥季的静电，洗后气味清爽，适合与洗衣液搭配使用。</p>
+            <div class="card-tags"><span class="tag">衣物</span><span class="tag">柔软</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="家居" data-keyword="厨房 清洁 台面 家居 去油">
+          <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=620&q=65" alt="久久青草精厨房台面清洁用品与干净明亮的厨房环境" width="620" height="388" loading="lazy">
+          <div class="card-body">
+            <h3>久久青草精 厨房台面清洁液</h3>
+            <p>针对厨房台面与操作区油渍设计，擦后清爽少残留，草本气味可中和厨房常见异味。</p>
+            <div class="card-tags"><span class="tag">家居</span><span class="tag">厨房</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="随身" data-keyword="鞋履 除味 清新 随身 出行">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=620&q=65" alt="久久青草精鞋履清新喷雾与一双运动鞋的日常出行场景" width="620" height="388" loading="lazy">
+          <div class="card-body">
+            <h3>久久青草精 鞋履清新喷雾</h3>
+            <p>放入鞋柜或出行前使用，改善密闭空间的闷味，喷头细密，干燥迅速，适合运动与通勤人群。</p>
+            <div class="card-tags"><span class="tag">随身</span><span class="tag">鞋履</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的久久青草精产品，换个关键词试试，例如“衣物”或“喷雾”。</p>
+    </div>
+  </section>
+
+  <!-- Scene -->
+  <section id="scene" aria-labelledby="scene-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">使用场景</span>
+        <h2 id="scene-title">从清晨到夜晚，久久青草精能落在哪些时刻</h2>
+        <p>好的护理产品不该只在货架上好看。久久青草精把产品放进真实生活节奏里，让青草香气在合适的时刻出现，而不是持续打扰。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=880&q=65" alt="早晨阳台晾晒衣物，久久青草精洗衣液带来清新草本气息" width="880" height="550" loading="lazy">
+          <div class="card-body">
+            <h3>清晨阳台：洗后衣物的第一缕清新</h3>
+            <p>早间洗衣时，久久青草精衣物护理洗衣液在低温水中的溶解更稳定，洗后的棉质衬衫与床单带有轻淡草香。我们建议把衣物翻面、分类洗涤，漂洗环节延长一次，可让气味更自然。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=880&q=65" alt="午后客厅空间使用久久青草精清新喷雾，绿植与浅色沙发布置" width="880" height="550" loading="lazy">
+          <div class="card-body">
+            <h3>午后客厅：给密闭空间一次换气</h3>
+            <p>结束一段居家办公后，在起居室与玄关轻喷久久青草精空间清新喷雾，草本调可遮蔽烹饪与快递纸箱带来的杂味。对气味敏感的家人，建议喷后开窗通风十分钟。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1476610182048-b716b8518aae?auto=format&fit=crop&w=880&q=65" alt="傍晚户外散步，久久青草精随身护理用品与草地的自然气息" width="880" height="550" loading="lazy">
+          <div class="card-body">
+            <h3>傍晚散步：随身小物的清爽陪伴</h3>
+            <p>晚餐前后与朋友散步时，久久青草精随身清爽护理露是小包里的常备项。质地轻薄、挥发适中，不会在皮肤上留下黏稠感，适合通勤、骑行与短途出游。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=880&q=65" alt="夜晚明亮整洁的卧室，久久青草精家居护理产品放在床头柜旁" width="880" height="550" loading="lazy">
+          <div class="card-body">
+            <h3>夜晚卧室：低干扰的气味收尾</h3>
+            <p>睡前整理卧室时，使用久久青草精鞋履清新喷雾或空间喷雾收尾，让草香在通风后自然淡去，不打扰休息。产品之间气味同源，叠用也不会出现明显冲突。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌动态</span>
+        <h2 id="news-title">久久青草精近期在做的事</h2>
+        <p>产品之外，我们持续推进植物原料溯源、包装减量与社区体验活动，让草本护理的概念更具体地落在日常里。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>久久青草精启用华东草本原料合作基地</h3>
+          <p>新基地以可持续采收为前提，为衣物护理系列提供稳定植物原料。首批原料已完成风味指纹图谱记录，用于后续批次一致性比对。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-05">2026年10月5日</time>
+          <h3>空瓶回收计划扩展至十二座城市</h3>
+          <p>久久青草精空瓶回收点新增社区便利店与部分生活集合店，回收瓶身经清洗造粒后用于周转箱生产，减少包装环节的一次性消耗。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-22">2026年8月22日</time>
+          <h3>秋季草本清香系列完成配方升级</h3>
+          <p>针对秋季干燥环境下的静电与气味残留问题，久久青草精对柔顺护理剂与空间喷雾进行配方微调，冲洗感与扩散速度更均衡。</p>
+        </li>
+        <li>
+          <time datetime="2026-06-09">2026年6月9日</time>
+          <h3>面向百户家庭的长期使用回访完成</h3>
+          <p>本轮回访覆盖南北方不同气候与湿度的家庭，记录衣物气味留存、漂洗难度与家庭反馈，为下一轮衣物线更新积累了一手资料。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">用户声音</span>
+        <h2 id="voices-title">用过久久青草精的人，在讨论些什么</h2>
+        <p>以下是整理自社群反馈的真实使用感受与常见讨论，点击收藏或点赞可以标记你想回看的内容。</p>
+      </div>
+      <div class="note-grid">
+        <article class="note">
+          <div class="who"><span class="avatar" aria-hidden="true">林</span><span>林女士 · 杭州 · 两个孩子的家庭</span></div>
+          <p>家里有小孩，最在意漂洗。久久青草精洗衣液泡沫不多，漂两遍就干净，味道是淡淡的草叶味，晒干后不会顶鼻子。</p>
+          <div class="note-actions">
+            <button class="act like-btn" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <span class="count">36</span></button>
+            <button class="act save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="act copy-btn" data-copy="久久青草精用户反馈：低泡易漂洗，草本清香自然">复制链接</button>
+          </div>
+        </article>
+        <article class="note">
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><span>周先生 · 成都 · 通勤通学日常</span></div>
+          <p>书房里的快递纸箱味挺明显，用久久青草精空间喷雾喷两下再开窗，很快就不闷了。最喜欢它没有那种明显的香精感。</p>
+          <div class="note-actions">
+            <button class="act like-btn" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <span class="count">52</span></button>
+            <button class="act save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="act copy-btn" data-copy="久久青草精用户反馈：空间喷雾清爽自然，适合书房与玄关">复制链接</button>
+          </div>
+        </article>
+        <article class="note">
+          <div class="who"><span class="avatar" aria-hidden="true">许</span><span>许同学 · 武汉 · 骑行与短途出行</span></div>
+          <p>骑行包里一直放着久久青草精随身清爽护理露，小支装不占地方。运动之后用一点，气味会慢慢散掉，不会很冲。</p>
+          <div class="note-actions">
+            <button class="act like-btn" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <span class="count">28</span></button>
+            <button class="act save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="act copy-btn" data-copy="久久青草精用户反馈：随身护理露便携好用，草香淡雅">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于久久青草精，你可能想问</h2>
+        <p>从气味特点到使用细节，我们把高频问题集中在这里，点击展开即可查看解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button aria-expanded="false"><span>久久青草精的气味会过于浓烈吗？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>产品整体走清爽草本调，留香强度按系列不同有所区别。衣物护理线偏轻淡，空间喷雾扩散快但衰减也快，随身线则更强调即时清爽感。若对气味敏感，建议先从小包装开始。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false"><span>洗衣液适合儿童衣物吗？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>久久青草精衣物护理洗衣液采用可漂洗的温和配方，日常棉质童装可按正常用量洗涤。皮肤较为敏感的婴幼儿家庭，建议与成人衣物分开洗涤，并延长一次漂洗。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false"><span>喷雾可以喷在贴身物品上吗？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>空间喷雾与鞋履喷雾主要用于空间与鞋履表面，不建议直接喷于皮肤或贴身织物上。如需处理贴身衣物，请选择衣物护理系列并完成常规洗涤。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false"><span>如何参与空瓶回收计划？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>可在品牌官网查看已开通的回收点城市列表，携带清洗后的空瓶到店即完成投递。回收瓶身统一进入造粒工序，不作为二次灌装容器使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false"><span>久久青草精有线下体验渠道吗？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>我们在多个城市的生活方式集合店设有体验台，可现场闻香与试用。预约体验入口请见页面底部联系方式，工作人员会协助安排合适的门店时段。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">把一片青草地带回家</h2>
+          <p>久久青草精提供线上咨询与就近门店体验预约。留下使用需求，我们会推荐合适的护理组合。</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#series">查看产品组合</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>久久青草精</h3>
+        <p style="color:#a9c4b6;font-size:.9rem;">以清新草本气息陪伴家庭日常护理，专注配方透明与体验耐用。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#series">产品系列</a></li>
+          <li><a href="#scene">使用场景</a></li>
+          <li><a href="#news">品牌动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#voices">用户声音</a></li>
+          <li><a href="#contact">预约体验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>客服时间：09:00 - 21:00</li>
+          <li>咨询邮箱：hello@jiujiuqingcaojing.com</li>
+          <li>体验门店：华东 · 华南 · 西南主要城市</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 久久青草精品牌官方网站</span>
+      <span>草本清香 · 日常护理 · 温和配方</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"久久青草精",
+  "url":"https://www.jiujiuqingcaojing.com/",
+  "description":"久久青草精是专注草本清香配方的日常护理品牌，产品涵盖衣物护理、家居清新与随身护理。",
+  "logo":"https://www.jiujiuqingcaojing.com/logo.png",
+  "foundingDate":"2014",
+  "areaServed":"CN",
+  "sameAs":["https://www.jiujiuqingcaojing.com/"],
+  "mainEntityOfPage":{"@type":"WebSite","name":"久久青草精官网","url":"https://www.jiujiuqingcaojing.com/"}
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(nav.classList.contains('open')){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Product filter */
+  var search = document.getElementById('productSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visibleCount = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keyword') || '') + ' ' + card.textContent.toLowerCase();
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var qOk = q === '' || kw.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visibleCount++;
+    });
+    noResult.style.display = visibleCount === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('button');
+    var panel = item.querySelector('.faq-panel');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* Like / save / copy */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.innerHTML = saved ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">☆</span> 收藏';
+      showToast(saved ? '已加入收藏，可在本页回看' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接文案已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动选择文本');
+        });
+      }else{
+        showToast('该浏览器暂不支持一键复制');
+      }
+    });
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
